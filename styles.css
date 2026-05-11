@@ -1,0 +1,379 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #1a1a1a;
+    color: #fff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Typography */
+h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 2rem;
+    letter-spacing: -0.02em;
+}
+
+h2 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    letter-spacing: -0.01em;
+}
+
+h3.subtitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+p.description {
+    font-size: 1.1rem;
+    color: #ccc;
+    margin-bottom: 2rem;
+}
+
+p.detail-text {
+    font-size: 1.1rem;
+    color: #aaa;
+    margin-bottom: 3rem;
+    line-height: 1.8;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: transparent;
+    transition: background-color 0.3s ease;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar.scrolled {
+    background-color: rgba(17, 17, 17, 0.95);
+    backdrop-filter: blur(10px);
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-box {
+    background-color: #e60012;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+    font-size: 1.2rem;
+    border-radius: 4px;
+}
+
+.logo-text {
+    font-weight: 800;
+    font-size: 0.9rem;
+    line-height: 1.1;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    font-size: 1rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #e60012;
+}
+
+.nav-utils {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.nav-utils a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10%;
+    overflow: hidden;
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    z-index: -2;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(10, 20, 40, 0.8) 0%, rgba(10, 20, 40, 0.2) 100%);
+    z-index: -1;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin-top: 5rem;
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border: 1px solid #fff;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #111;
+}
+
+.btn.small {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+}
+
+.hero-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.scroll-indicator {
+    font-size: 0.9rem;
+    color: #aaa;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.news-ticker {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.news-ticker strong {
+    color: #fff;
+}
+
+/* Split Sections */
+.split-section {
+    display: flex;
+    min-height: 800px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.split-section.reverse {
+    flex-direction: row-reverse;
+}
+
+.dark-bg {
+    background-color: #161616;
+}
+
+.split-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.left-text, .right-text {
+    padding: 5rem 10%;
+}
+
+.text-content {
+    max-width: 500px;
+    position: relative;
+    z-index: 2;
+}
+
+.faded-bg-text {
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+    font-size: 6rem;
+    font-weight: 800;
+    color: rgba(255,255,255,0.03);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.faded-bg-text.stack {
+    display: flex;
+    flex-direction: column;
+    line-height: 0.8;
+}
+
+.image-grid {
+    display: flex;
+    height: 100%;
+}
+
+.image-grid img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.full-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* News Section */
+.news-section {
+    padding: 8rem 10%;
+}
+
+.news-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.news-header h2 {
+    margin-bottom: 0;
+    font-size: 4rem;
+}
+
+.btn-more {
+    font-size: 0.9rem;
+    color: #ccc;
+    transition: color 0.3s;
+}
+
+.btn-more:hover {
+    color: #fff;
+}
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.news-card {
+    background-color: #222;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 2rem;
+}
+
+.news-content .category {
+    color: #e60012;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-right: 1rem;
+}
+
+.news-content .date {
+    color: #888;
+    font-size: 0.85rem;
+}
+
+.news-content h4 {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .split-section {
+        flex-direction: column !important;
+    }
+    .split-content {
+        min-height: 500px;
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+}
